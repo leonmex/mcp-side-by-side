@@ -89,7 +89,7 @@ Start the container with the name `sidebyside`. This creates a long-running inst
 ```bash
 docker run -d \
   --name sidebyside \
-  leonmex/mcp-side-by-side:1.0.1
+  leonmex/mcp-side-by-side:v1.0.1
 ```
 
 _Note: In a real production or persistent setup, you would pass the environment variables here if you wanted them baked into the container session, but typically for MCP we inject them via the `docker exec` command in the client config._
